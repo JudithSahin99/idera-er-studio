@@ -123,3 +123,4 @@ Yes, change the target platform in the model properties and ER Studio will regen
 Idera and ER Studio are trademarks of Idera, Inc. Other database platform names referenced in models and reports belong to their respective owners. This page provides usage guidance only and is not affiliated with or endorsed by Idera.
 
 <!-- m:184787f38b -->
+
